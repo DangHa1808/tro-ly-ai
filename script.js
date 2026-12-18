@@ -3,7 +3,7 @@
 // Cách an toàn: đặt PROXY_URL (Cloudflare Worker, xem worker.js) và để GEMINI_API_KEY rỗng.
 // KHÔNG đưa key thật lên GitHub.
 // =========================================================================
-const PROXY_URL = "";          // ví dụ: "https://chatbox.ten-ban.workers.dev"
+const PROXY_URL = "https://cold-lake-3f3f.web-dangha.workers.dev/";          // ví dụ: "https://chatbox.ten-ban.workers.dev"
 const GEMINI_API_KEY = "";     // chỉ dùng khi chạy thử Gemini trực tiếp trên máy
 
 const MODEL_LIST = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash", "gemini-2.5-flash-lite"];
